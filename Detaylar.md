@@ -1,4 +1,6 @@
-Derlenen,
+**Derlenen** bir yazilim kaynak kodu yorumlananlar gibi yavaş çalışmaz. Elinizdeki işlemcinin kapasitesini daha iyi kullanır, daha hızlı ve temiz bir iş çıkartır. Ayrıca yorumlanan diller bir yorumlayıcı yazılım yüklü olmalıdır aksi halde calistirilamazlar. Java ve .net gibi platformlar ise ilgili çalışma ortamının (virtual machine/runtime) yüklü olmasına ihtiyaç duyarlar. Güncel bir JRE kurulumunun diskte ne kadar yer kapladığını 
+
+
 
 Linux ve x86-64 işlemci mimarisinde çalışacak olan,
 
