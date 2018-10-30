@@ -1,4 +1,4 @@
-**Yeni Bir Programlama Dili Geliştirelim**
+## **Yeni Bir Programlama Dili Geliştirelim**
 
 Bismillahirrahmanirrahim,
 
