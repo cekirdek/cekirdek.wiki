@@ -6,8 +6,13 @@ Amaç **hızlı ürün çıkarmak** ise üst paragrafta anlatılanlar bir yere k
 
 (Tek başıma) **Tüm işletim sistemlerini ve işlemci mimarilerini** destekleyen bir derleyici geliştirmem mümkün değil. Masaüstü ortamım olan Linux işletim sistemini ve x86-64 işlemci mimarisini tercih edeceğim. Bunun dışında gelecekte arm64 işlemci mimarisini de desteklemek istiyorum. Bu mimari her geçen gün çok daha hızlı ve yaygın hale gelmekte. Bugün sahip olduğum cep telefonumda bile 2Ghz 8 çekirdekli bir arm64 işlemci bulunmakta olduğu düşünüldüğünde gelecekte masaüstü ve sunucu piyasasında x86 ile rekabet edeceği öngörülmektedir.
 
+**Optimizasyonlar** yeterli seviyede yapılmadığı veya önemsenmez iyi için neredeyse tüm uygulamalar mümkün olandan çok ama çok daha kötü şartlarda çalışmaktalar. Bu çoğunlukla hız olarak karşımıza çıkıyor, kimi zaman da aşırı bellek kullanımı ile sonlaniyor. Problemin en kotu tarafı ise konuya dair işlemci, assembly programlama dili ve algoritmalar seviyesinde bakan birisi değilseniz konuda ile ilgili hiç farkındalığınız olmayabiliyor.
 
+**Optimizasyon** pek çok noktada gerekli olabilmekte. İlk olarak probleme ait çözümü yansıtan algoritmaya değinmek zorundayız. Algoritmanız kötü ise diğer şeyler ne kadar yerli yerinde de olsa yazılımınız kötü çalışacaktir. İlk duzeltme algoritmada yapılmalıdır. Algoritmanız dışında küçük de olsa kötü yazılmış bir kod parçası sizi her zaman sıkıntıya sokabilir.
 
+Optimizasyonlar sadece hız için yapılmazlar.
+
+Kimi eksikler geliştiricilerden kaynaklanmakta ise de bir kısmı da derleyicinin ürettiği assembly kaynak kodu kalitesi ve 
 
 
 Optimizasyonlara önem verilen,
