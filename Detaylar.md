@@ -8,7 +8,14 @@ Amaç **hızlı ürün çıkarmak** ise üst paragrafta anlatılanlar bir yere k
 
 **Optimizasyonlar** yeterli seviyede yapılmadığı veya önemsenmez iyi için neredeyse tüm uygulamalar mümkün olandan çok ama çok daha kötü şartlarda çalışmaktalar. Bu çoğunlukla hız olarak karşımıza çıkıyor, kimi zaman da aşırı bellek kullanımı ile sonlaniyor. Problemin en kotu tarafı ise konuya dair işlemci, assembly programlama dili ve algoritmalar seviyesinde bakan birisi değilseniz konuda ile ilgili hiç farkındalığınız olmayabiliyor.
 
-**Optimizasyon** pek çok noktada gerekli olabilmekte. İlk olarak probleme ait çözümü yansıtan algoritmaya değinmek zorundayız. Algoritmanız kötü ise diğer şeyler ne kadar yerli yerinde de olsa yazılımınız kötü çalışacaktir. İlk duzeltme algoritmada yapılmalıdır. Algoritmanız dışında küçük de olsa kötü yazılmış bir kod parçası sizi her zaman sıkıntıya sokabilir.
+**Optimizasyon** pek çok noktada gerekli olabilmekte. İlk olarak probleme ait çözümü yansıtan algoritmaya değinmek zorundayız. Algoritmanız kötü ise diğer şeyler ne kadar yerli yerinde de olsa yazılımınız kötü çalışacaktir. İlk duzeltme algoritmada yapılmalıdır. Algoritmanız dışında küçük de olsa kötü yazılmış bir kod parçası sizi her zaman sıkıntıya sokabilir. İlgili küçük dokunuşu yapmalısınız. Bunun dışında kötü bir yazılım tasarımı yapmissinizdir ve yazılım zaten kendisinde olan bir veriyi hiç gerek yokken çok kez başka bir kaynaktan kendisine çekiyor olabilir. Bu durumda işleyişi degistirirsiniz. Tüm bu değindiğim konular yazılımı geliştiren kişinin düzeltmesi gereken problemlerdir.
+
+İşleri zamanla geri dönüşü zor bir biçimde artarak kotulestiren şey ise yazılımın kullandığı kütüphanelerde var olan (optimizasyon gerektiren) kisimlardir. Buralara kütüphaneyi kullanan geliştiricinin dokunup düzeltmesi pratik manada çok zordur. İşin daha kötü tarafı ilgili kütüphane çok sayıda başka kütüphanelere de bağımlı olabilmesidir.
+
+Konunun bir başka tarafı ise programlama dili ile ilgili optimizasyon eksikleridir. 
+
+
+
 
 Optimizasyonlar sadece hız için yapılmazlar.
 
