@@ -18,16 +18,10 @@ Optimizasyonlar sadece (işlemci üstündeki) hız için gereklidir diyemeyiz. B
 
 Çoğu **hızlı gelistiriciler** bir yerde sorun gördüklerinde optimizasyon yapmanin gerekli olduğunu düşünürler. Biz ise optimizasyonlari olmazsa olmaz olarak dusunecegiz. Böylece derleyici, kütüphaneleri ve derlenmiş dosyaların bilgisayarin kaynaklarını en iyi şekilde kullanmasini sağlayacağız. Acelemiz yok, israfı sevmeyiz, bir şey daha iyi yapilabilecekken kötü yapılmasına razı olmayız. Bugün geliştirilen bir uygulama yarın binlerce bilgisayarda belki milyonlarca saat çalışacak. Uygulama daha optimize olsaydı daha az enerji harcanacaktı, daha az kaynağa ihtiyaç duyulacakti. Geliştirici pratik olarak her noktaya dokunup oraları optimize edemeyebilir fakat bir programlama dili bu konuda çok güzel bir altyapı sunabilir.
 
+Derleyici kendi kaynak kodunu derleyebilecek olgunluğa gelene kadar JAVA ile geliştirilecek. JAVA aşina olduğum diller arasında en hızlı ve en kolay geliştirme yaptığım dil olmasından dolayı tercih edildi.
 
+Nasıl geliştirildiği ile ilgili dökümantasyon oluşturmayı da amaçlıyorum. Böylece bu konulara ilgi duyan insanlar için de bir kaynak teşkil edecek. Diğer taraftan açık kaynak kodlu bir proje olduğu için bilgi almaktan öte deney yapmayı sevenler için kodları kurcalama imkanları olacak. Son olarak ise bu şekilde paylaşmak diğer insanların da eleştirilerini, fikirlerini alabilmemi kolaylaştıracak.
 
+Programlama dili ile ilgili şu ana kadar karar verilmemiş olan tüm detaylar zamanı geldiğinde düşünülecek ve bir karar verilecek. Her şeyi en başta düşünüp yola çıkmak isterken hiç yola çıkamamak gibi bir problemle uğraşmak mantıklı değil. Aşırı mükemmeliyetçi olmamak lazım. Bir şeye karar verilmişl olsa da sonradan bunun değişebileceğini de belirtmek isterim. Programlama dili geliştirmek büyük ve uzun bir süreç, bu süreçte herkes yeni şeyler öğreniyor olacak dolayısıyla bazı şeyler zamanla değişecektir.
 
-
-Kendi kaynak kodunu derleyebilene kadar JAVA ile geliştirilecek olan,
-
-Nasıl geliştirildiği ile ilgili dökümantasyonu tutulan,
-
-Diğer detayları zamanı geldiğinde karar verilecek olan,
-
-Açık kaynak kodlu bir programlama dili projesi.
-
-
+Derleyici kaynak kodlarının **lisansı** için GPL tercih edeceğim. GPL lisansı ile benim dışımdaki insanların kodlar üzerinde şunlar hariç her şeyi yapma imkanları olacak : 1) Lisansı değiştirmeniz mümkün olmayacak, lisans daima GPL olarak kalacaktır. 2) Kodları gizleyip paylaşmanız/satmanız mümkün olmayacak, kodları gizlemeden paylaşabilir veya satabilirsiniz. 3) Kodların haklarını kendi üstünüze alamazsınız.
