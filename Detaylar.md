@@ -6,23 +6,21 @@ Amaç **hızlı ürün çıkarmak** ise üst paragrafta anlatılanlar bir yere k
 
 (Tek başıma) **Tüm işletim sistemlerini ve işlemci mimarilerini** destekleyen bir derleyici geliştirmem mümkün değil. Masaüstü ortamım olan Linux işletim sistemini ve x86-64 işlemci mimarisini tercih edeceğim. Bunun dışında gelecekte arm64 işlemci mimarisini de desteklemek istiyorum. Bu mimari her geçen gün çok daha hızlı ve yaygın hale gelmekte. Bugün sahip olduğum cep telefonumda bile 2Ghz 8 çekirdekli bir arm64 işlemci bulunmakta olduğu düşünüldüğünde gelecekte masaüstü ve sunucu piyasasında x86 ile rekabet edeceği öngörülmektedir.
 
-**Optimizasyonlar** yeterli seviyede yapılmadığı veya önemsenmez iyi için neredeyse tüm uygulamalar mümkün olandan çok ama çok daha kötü şartlarda çalışmaktalar. Bu çoğunlukla hız olarak karşımıza çıkıyor, kimi zaman da aşırı bellek kullanımı ile sonlaniyor. Problemin en kotu tarafı ise konuya dair işlemci, assembly programlama dili ve algoritmalar seviyesinde bakan birisi değilseniz konuda ile ilgili hiç farkındalığınız olmayabiliyor.
+**Optimizasyonlar** yeterli seviyede yapılmadığı veya önemsenmediği için neredeyse tüm uygulamalar mümkün olandan çok ama çok daha kötü şartlarda çalışmaktadırlar. Bu çoğunlukla hız olarak karşımıza çıkıyor, kimi zaman da aşırı bellek kullanımı ile sonlaniyor. Problemin en kotu tarafı ise konuya dair işlemci, assembly programlama dili ve algoritmalar seviyesinde bakan birisi değilseniz konu ile ilgili hiç farkındalığınız olmayabiliyor. İnsanları aldatan şey ise şu anda benim bilgisayarımda oldukça iyi çalışıyor diye düşünmeleri. Eger uygulamayı sadece iki kat hızlı çalıştırsanız uygulama uçuyor diyecekler...
 
 **Optimizasyon** pek çok noktada gerekli olabilmekte. İlk olarak probleme ait çözümü yansıtan algoritmaya değinmek zorundayız. Algoritmanız kötü ise diğer şeyler ne kadar yerli yerinde de olsa yazılımınız kötü çalışacaktir. İlk duzeltme algoritmada yapılmalıdır. Algoritmanız dışında küçük de olsa kötü yazılmış bir kod parçası sizi her zaman sıkıntıya sokabilir. İlgili küçük dokunuşu yapmalısınız. Bunun dışında kötü bir yazılım tasarımı yapmissinizdir ve yazılım zaten kendisinde olan bir veriyi hiç gerek yokken çok kez başka bir kaynaktan kendisine çekiyor olabilir. Bu durumda işleyişi degistirirsiniz. Tüm bu değindiğim konular yazılımı geliştiren kişinin düzeltmesi gereken problemlerdir.
 
-İşleri zamanla geri dönüşü zor bir biçimde artarak kotulestiren şey ise yazılımın kullandığı kütüphanelerde var olan (optimizasyon gerektiren) kisimlardir. Buralara kütüphaneyi kullanan geliştiricinin dokunup düzeltmesi pratik manada çok zordur. İşin daha kötü tarafı ilgili kütüphane çok sayıda başka kütüphanelere de bağımlı olabilmesidir.
+İşleri zamanla geri dönüşü zor bir biçimde artarak kotulestiren şey ise yazılımın kullandığı kütüphanelerde var olan problemli (optimizasyon gerektiren) kisimlardir. Buralara kütüphaneyi kullanan geliştiricinin dokunup düzeltmesi pratik manada çok zordur. İşin daha kötü tarafı ilgili kütüphanenin çok sayıda başka kütüphanelere de bağımlı olabilmesidir.
 
-Konunun bir başka tarafı ise programlama dili ile ilgili optimizasyon eksikleridir. 
+Konunun bir başka tarafı ise programlama dili ile ilgili optimizasyon eksikleridir. Derleyici assembly seviyesinde çıktı üretirken bazı kısımlara yeterince dikkat etmediği için kötü bir kod üretiyor olabilir. Derleyici dışında programlama dili ile ilgili en başta karar verilen unsurlar sizi yavaş kılıyor olabilir. Bunlar dışında programlama dilinin size standart olarak sunduğu fonksiyonlar, bunlara ait kütüphaneler yeterince optimize edilmemiş olabilir. Tüm bunlar yavaş ve kötü bir uygulamanın nedenleridir.
 
+Optimizasyonlar sadece (işlemci üstündeki) hız için gereklidir diyemeyiz. Bazen bellek kötü kullanılıyor olabilir. Başka bir yerde gereksiz okuma veya yazmalar yapılıyor olabilir. Donanım kaynakları nerede israf edilebiliyorsa oralarda optimizasyon yapılabilir...
 
-
-
-Optimizasyonlar sadece hız için yapılmazlar.
-
-Kimi eksikler geliştiricilerden kaynaklanmakta ise de bir kısmı da derleyicinin ürettiği assembly kaynak kodu kalitesi ve 
+Çoğu **hızlı gelistiriciler** bir yerde sorun gördüklerinde optimizasyon yapmanin gerekli olduğunu düşünürler. Biz ise optimizasyonlari olmazsa olmaz olarak dusunecegiz. Böylece derleyici, kütüphaneleri ve derlenmiş dosyaların bilgisayarin kaynaklarını en iyi şekilde kullanmasini sağlayacağız. Acelemiz yok, israfı sevmeyiz, bir şey daha iyi yapilabilecekken kötü yapılmasına razı olmayız. Bugün geliştirilen bir uygulama yarın binlerce bilgisayarda belki milyonlarca saat çalışacak. Uygulama daha optimize olsaydı daha az enerji harcanacaktı, daha az kaynağa ihtiyaç duyulacakti. Geliştirici pratik olarak her noktaya dokunup oraları optimize edemeyebilir fakat bir programlama dili bu konuda çok güzel bir altyapı sunabilir.
 
 
-Optimizasyonlara önem verilen,
+
+
 
 Kendi kaynak kodunu derleyebilene kadar JAVA ile geliştirilecek olan,
 
