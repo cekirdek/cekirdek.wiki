@@ -1,4 +1,4 @@
-Öncelikle var olan dillere kısaca deginelim.
+**Var olan dillerdeki sorunlar :**
 
 C gerçekten en sevdiklerimden fakat kütüphaneleri dağınık, derleyici ve kütüphane optimizasyonlari yetersiz. Yeni programlama dillerinde alışmış olduğumuz bazı özelliklerden yoksun. Geliştirme aşaması zor ve yavaş. Standart kütüphanesi çok küçük.
 
@@ -6,17 +6,8 @@ C# ve Java güncel dillerden. Büyükçe bir çalışma ortamı (virtual machine
 
 Ruby, Python, PHP gibi diller ise yorumlandiklari için oldukça yavaş çalışırlar. Bir yorumlayıcı yazılımın yüklü olması gereklidir.
 
-
-
-
-
-
-Neden yeni bir programlama dili?
-
-Hızlı
-Geniş kütüphane
-Yerine göre ASM ile kutuphane
+**Neden yeni bir programlama dili?**
 
 - Java gibi yüksek seviyeli fakat C gibi hızlı bir programlama diline var olan ihtiyaç.
 
-
+- Hızlı, geniş bir kütüphaneye sahip, yerine göre gereken kısımları assembly ile geliştirilen bir programlama diline var olan ihtiyaç.
