@@ -5,7 +5,7 @@
 - Değişkenlere atamalar < veya > karakteri ile gösterilen yöne doğru yapılsın. (Çoğu programlama dilinde atama için = karakteri tercih edilir)
 - Değişken tipleri değişken isminden sonra belirtilir. İsim ile tip : karakteri ile ayrılır. 32 bit işaretli tam sayı için tip i32 dir.
 - Değişken tanımlanırken değişkenin tipi atanacak olan değer ile birlikte geliyorsa <: veya :> atama operatörleri kullanılır.
-- Değişkenlere tanımlandığı anda ilk değerleri atanır.
+- Değişkenlere tanımlandığı anda ilk değerleri atanır. (Sadece tanımlanıp öylece bırakılamaz)
 - Değişken isimlerinde Türkçe karakterler de kullanılabilsin.
 - Programlama dilinin cümlecikleri ; karakteri ile sonlandırılır.
 - Şimdilik sadece 32 bit işaretli sayısal tipte (i32) değişkenler tanımlanabilsin.
