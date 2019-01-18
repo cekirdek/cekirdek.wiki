@@ -1,4 +1,4 @@
-[Wiki](wiki)  
+[Wiki]()  
 [Sık Sorulan Sorular](sık-sorulan-sorular)  
 [Sürüm Hedefleri](Sürüm-Hedefleri)  
 [Programlama Dili](programlama-dili)  
