@@ -5,14 +5,7 @@
 [Değişkenler](degiskenler)  
 [Operatörler](operatorler)  
 [Fonksiyonlar](fonksiyonlar)  
-[A](Aaa)
-
-[A](Aaa)
-
-[A](Aaa)
-
-[A](Aaa)
-
+...  
 [Makaleler](makaleler)  
 [01 Detaylar](Makale-01-Detaylar)  
 [02 Neden Yeni Bir Dil](Makale-02-Neden-Yeni-Bir-Dil)  
