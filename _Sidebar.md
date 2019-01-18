@@ -13,9 +13,7 @@
 
 [A](Aaa)
 
-***
-
-[A](Aaa)
+[Makaleler](makaleler)
 
 [A](Aaa)
 
