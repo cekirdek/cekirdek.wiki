@@ -1,18 +1,18 @@
-[A](Aaa)
+[Wiki](wiki)
+
+[Sürüm Hedefleri](surum-hedefleri)
 
 [A](Aaa)
 
-[A](Aaa)
+[Programlama Dili](programlama-dili)
 
-[A](Aaa)
+[Genel Özellikler](genel-ozellikler)
 
-[A](Aaa)
+[Değişkenler](degiskenler)
 
-[A](Aaa)
+[Operatörler](operatorler)
 
-[A](Aaa)
-
-[A](Aaa)
+[Fonksiyonlar](fonksiyonlar)
 
 [A](Aaa)
 
