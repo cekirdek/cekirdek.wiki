@@ -1,5 +1,5 @@
 [Wiki](http://github.com/enginkuzu/Yeni-Bir-Programlama-Dili/wiki)  
-[Sık Sorulan Sorular](Sık-Sorulan-Sorular)  
+[Güncel Durum](Güncel-Durum)  
 [Sürüm Hedefleri](Sürüm-Hedefleri)  
 [Programlama Dili](Programlama-Dili)  
 * [Genel Özellikler](Genel-Özellikler)  
@@ -8,6 +8,7 @@
 * [Operatörler](Operatorler)  
 * [Fonksiyonlar](Fonksiyonlar)  
 * ...  
+[Sık Sorulan Sorular](Sık-Sorulan-Sorular)  
 
 [Makaleler](Makaleler)  
 * [01 Detaylar](Makale-01-Detaylar)  
