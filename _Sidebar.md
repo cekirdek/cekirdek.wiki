@@ -1,5 +1,5 @@
 [Wiki]()  
-[Sık Sorulan Sorular](sık-sorulan-sorular)  
+[Sık Sorulan Sorular](Sık-Sorulan-Sorular)  
 [Sürüm Hedefleri](Sürüm-Hedefleri)  
 [Programlama Dili](programlama-dili)  
 * [Genel Özellikler](genel-ozellikler)  
