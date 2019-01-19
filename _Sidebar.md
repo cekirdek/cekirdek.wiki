@@ -3,6 +3,7 @@
 [Sürüm Hedefleri](Sürüm-Hedefleri)  
 [Programlama Dili](Programlama-Dili)  
 * [Genel Özellikler](Genel-Özellikler)  
+* [Açıklama İfadeleri](Açıklama-İfadeleri)  
 * [Değişkenler](Değişkenler)  
 * [Operatörler](Operatorler)  
 * [Fonksiyonlar](Fonksiyonlar)  
