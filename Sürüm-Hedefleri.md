@@ -1,4 +1,3 @@
-***
 Sürüm 0.1 : İlk kararlı sürüm duyurusu. (Tahminen 2019 Mart sonu)
 * En küçük hali ile dilin tasarımı ve ilgili belgeleme çalışmaları.  
 * Tasarıma ait kelime ve cümle yapılarının ayrıştırılması ile ilgili geliştirmeler.  
