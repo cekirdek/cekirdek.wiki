@@ -38,6 +38,8 @@ Sürüm 0.10 : Dizi veri tipi (---)
 ***
 Sürüm 0.11 : Dinamik dizi veri tipi (---)
 ***
+Sürüm 0.12 : Döngü ve kontrol deyimleri eklenecek (---)
+***
 Çok sayıda başka sürümler...
 ***
 Sürüm 1.0 : Kendi kendisini derleyebilmek.  (---)
