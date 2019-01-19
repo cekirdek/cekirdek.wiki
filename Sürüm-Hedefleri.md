@@ -26,15 +26,18 @@ Sürüm 0.4 : Ondalıklı veri tipi eklenecek (---)
 ***
 Sürüm 0.5 : Karakter (char) veri tipi eklenecek (---)
 ***
-Sürüm 0.5 : Fonksiyon tanımlamak ve kullanmak (---)
+Sürüm 0.6 : Fonksiyon tanımlamak ve kullanmak (---)
 ***
-Sürüm 0.5 : Fonksiyonların farklı veri tipleri ile dönüş yapabilmesi (---)
+Sürüm 0.7 : Fonksiyonların farklı veri tipleri ile dönüş yapabilmesi (---)
 ***
-Sürüm 0.5 : Dosya oluşturmak, yazmak ve kapatmak (---)
+Sürüm 0.8 : Dosya oluşturmak, yazmak ve kapatmak (---)
 ***
-Sürüm 0.5 : Dosya okumak (---)
+Sürüm 0.9 : Dosya okumak (---)
 ***
-
+Sürüm 0.10 : Dizi veri tipi (---)
+***
+Sürüm 0.11 : Dinamik dizi veri tipi (---)
+***
 Çok sayıda başka sürümler...
 ***
 Sürüm 1.0 : Kendi kendisini derleyebilmek.  (---)
