@@ -1,1 +1,1 @@
-Bu kategori altında programlama dili ile ilgili tasarıma ait detaylardan geliştirmesi tamamlananlara değinilecektir. Dolayısıyla burada bulunan örnekleri anlayıp bunları yeri geldiğinden kullanabiliyorsanız bu programlama dili ile geliştirme yapabilorsunuz demektir.
+Bu kategori altında programlama dili ile ilgili tasarıma ait detaylardan geliştirmesi tamamlananlara değinilecektir. Dolayısıyla burada bulunan örnekleri anlayıp bunları yeri geldiğinden kullanabiliyorsanız bu programlama dili ile geliştirme yapabiliyorsunuz demektir.
