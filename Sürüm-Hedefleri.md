@@ -40,6 +40,10 @@ Sürüm 0.11 : Dinamik dizi veri tipi (---)
 ***
 Sürüm 0.12 : Döngü ve kontrol deyimleri eklenecek (---)
 ***
+Sürüm 0.13 : Temel veri tipleri tamamlanacak (---)
+***
+Sürüm 0.14 : Gelişmiş veri tipleri tamamlanacak (---)
+***
 Çok sayıda başka sürümler...
 ***
 Sürüm 1.0 : Kendi kendisini derleyebilmek.  (---)
