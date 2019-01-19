@@ -1,4 +1,4 @@
-[Wiki](/)  
+[Wiki](http://github.com/enginkuzu/Yeni-Bir-Programlama-Dili/wiki)  
 [Sık Sorulan Sorular](Sık-Sorulan-Sorular)  
 [Sürüm Hedefleri](Sürüm-Hedefleri)  
 [Programlama Dili](programlama-dili)  
