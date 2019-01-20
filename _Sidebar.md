@@ -6,7 +6,6 @@
 * [Değişkenler](Değişkenler)
 * [Operatörler](Operatorler)
 * [Fonksiyonlar](Fonksiyonlar)
-* ...
 
 [Sık Sorulan Sorular](Sık-Sorulan-Sorular)  
 
