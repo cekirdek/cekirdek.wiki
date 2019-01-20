@@ -7,3 +7,7 @@ Aşağıdaki iki komut aynı şeyi ifade eder :
 Yukarıdaki `i64` ifadesi işaretli 64 bit tamsayıyı ifade eden veri tipinin ismidir. Sayılar varsayılan olarak 64 bit kabul edildiği için veri tipini sayı ile birlikte de atayabiliriz. Örneğin :  
 `sayı1 <: 27;`  
 `27 :> sayı1;`
+
+Tanımlı bir değişkene aşağıdaki örneklerdeki gibi atama yapılabilir :  
+`sayı1 > sayı2;`  
+`133 > sayı2;`
