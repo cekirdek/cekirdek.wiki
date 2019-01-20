@@ -1,5 +1,4 @@
 [Wiki](http://github.com/enginkuzu/Yeni-Bir-Programlama-Dili/wiki)  
-[Güncel Durum](Güncel-Durum)  
 [Sürüm Hedefleri](Sürüm-Hedefleri)  
 [Programlama Dili](Programlama-Dili)
 * [Genel Özellikler](Genel-Özellikler)
