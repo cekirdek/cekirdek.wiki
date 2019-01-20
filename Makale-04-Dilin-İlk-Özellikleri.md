@@ -3,23 +3,23 @@
 - Kaynak kodlar tek bir dosyaya UTF-8 formatta kaydedilsin.
 - main gibi bir başlangıç fonksiyonuna gerek olmasın, yazılanlar sırayla işletilsin.
 - Değişkenlere atamalar < veya > karakteri ile gösterilen yöne doğru yapılsın. (Çoğu programlama dilinde atama için = karakteri tercih edilir)
-- Değişken tipleri değişken isminden sonra belirtilir. İsim ile tip : karakteri ile ayrılır. 32 bit işaretli tam sayı için tip i32 dir.
+- Değişken tipleri değişken isminden sonra belirtilir. İsim ile tip : karakteri ile ayrılır. 64 bit işaretli tam sayı için tip i64 dir.
 - Değişken tanımlanırken değişkenin tipi atanacak olan değer ile birlikte geliyorsa <: veya :> atama operatörleri kullanılır.
 - Değişkenlere tanımlandığı anda ilk değerleri atanır. (Sadece tanımlanıp öylece bırakılamaz)
 - Değişken isimlerinde Türkçe karakterler de kullanılabilsin.
 - Programlama dilinin cümlecikleri ; karakteri ile sonlandırılır.
-- Şimdilik sadece 32 bit işaretli sayısal tipte (i32) değişkenler tanımlanabilsin.
+- Şimdilik sadece 64 bit işaretli sayısal tipte (i64) değişkenler tanımlanabilsin.
 - Sadece toplama, çıkarma, çarpma ve tam sayılarda bölme işlemlerine destek verilsin.
 - Değişkenin içeriği ekrana basılabilsin. (Şimdilik 16'lık tabanda)
 - Kaynak kodların içine açıklama satırları yazılabilsin.
 
 Örnek kodlar :
 
-> sayi1 : i32 < 123750;
+> sayi1 : i64 < 123750;
 
 > sayi2 <: 123750;
 
-> 340777 > sayi1 : i32;
+> 340777 > sayi1 : i64;
 
 > 340777 :> sayi2;
 
