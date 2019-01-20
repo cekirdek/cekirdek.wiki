@@ -3,7 +3,7 @@ Açıklamalar geliştirilen kaynak kodların etrafına geliştiricinin düştü�
 Tek satırdan oluşan açıklama ifadesi :  
 `'bu bir açıklama satırıdır`
 
-Tek satırdan oluşan açıklama ifadesi :  
+Kodların sonuna eklenen açıklama ifadesi :  
 `sayı3.printhn; 'bu bir açıklama satırıdır`
 
 Çok satırdan oluşan açıklama ifadesi :  
