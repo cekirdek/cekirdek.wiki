@@ -1,1 +1,3 @@
 Bu kategori altında programlama dili ile ilgili tasarıma ait detaylardan geliştirmesi tamamlananlara değinilecektir. Dolayısıyla burada bulunan örnekleri anlayıp bunları yeri geldiğinden kullanabiliyorsanız bu programlama dili ile geliştirme yapabiliyorsunuz demektir.
+
+Programlama dilinin yapısı, fonksiyon isimleri İngilizce kelimelerden seçilmiştir. Bunun dışında kaynak kodları, dokümantasyonu gibi geriye kalan tüm detaylarda Türkçe tercih edilmiştir. Projenin ana dili Türkçedir.
