@@ -1,5 +1,3 @@
-## **Yeni Bir Programlama Dili Geliştirelim**
-
 Bismillahirrahmanirrahim,
 
 Yeni bir programlama dili geliştirmeye, kaynak kodlarını ve dil ile ilgili dökümantasyonlarını paylaşmaya başladım.
