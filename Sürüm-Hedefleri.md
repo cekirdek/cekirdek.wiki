@@ -8,6 +8,7 @@ Sürüm 0.1 : İlk kararlı sürüm duyurusu. (---)
 * Sonraki sürüm hedeflerine karar verilmesi.
 * Kaynak kod lisansının kesinleştirilmesi.
 * Programlama dili için isim seçimi.
+* Anahtar kelimeler (keyword) tespit edilecek.
 ***
 Sürüm 0.2 : Kütüphaneye ve programlama diline ait yenilikler (---)
 * i64 veri tipini 10'luk tabanda yazdırmak.
