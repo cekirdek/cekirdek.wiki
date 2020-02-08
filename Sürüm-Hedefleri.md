@@ -61,4 +61,4 @@ Henüz zamanlamasına karar verilmemiş olan geliştirmeler :
 * Pthread desteği sağlanacak.
 * Soket destegi sağlanacak.
 * Arm64 mimari desteğinin tamamlanması.
-* Örnek projeler belirlenerek çekirdek programlama dili geliştirilmesine başlanacak.
+* Örnek projeler belirlenerek çekirdek programlama dili ile geliştirilmesine başlanacak.
