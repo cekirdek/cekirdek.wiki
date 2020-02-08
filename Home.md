@@ -14,7 +14,7 @@ Kısa bir detay verecek olursak :
 - NULL veri tipini barındırmayan,
 - Kendi kaynak kodunu derleyebilene kadar JAVA ile geliştirilecek olan,
 - Diğer detayları zamanı geldiğinde karar verilecek olan,
-- Açık kaynak kodlu bir programlama dili projesi.
+- Açık kaynak kodlu (GPL lisansı ile korunan) bir programlama dili projesidir.
 
 Haftada 3-4 saat vakit ayırarak ilerleyecek olan proje oldukça uzun bir zamana yayılmış olacak. Detaylar için sürüm hedefleri sayfasını inceleyebilirsiniz.
 
