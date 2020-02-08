@@ -1,4 +1,4 @@
-Değişken belirli bir tipdeki veriyi ifade isimlerdir. İsim ve veri tipinden oluşurlar. Değişkenler tanımlandıkları zaman ilk değerleri de atanmak zorundadır. Değişken ismi ile değişken tipi `:` karakteri ile ayrılır. Atamalar ise `<` veya `>` sembolü ile yapılır. Sembolün gösterdiği yön atamanın yapıldığı yöndür.
+Değişken belirli bir tipdeki veriyi ifade eden isimlerdir. İsim ve veri tipinden oluşurlar. Değişkenler tanımlandıkları zaman ilk değerleri de atanmak zorundadır. Değişken ismi ile değişken tipi `:` karakteri ile ayrılır. Atamalar ise `<` veya `>` sembolü ile yapılır. Sembolün gösterdiği yön atamanın yapıldığı yöndür.
 
 Aşağıdaki iki komut aynı şeyi ifade eder :  
 `sayı1 : i64 < 27;`  
