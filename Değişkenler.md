@@ -12,8 +12,9 @@ Tanımlı bir değişkene aşağıdaki örneklerdeki gibi atama yapılabilir :
 `sayı1 > sayı2;`  
 `133 > sayı2;`
 
-Değişkenlerin ilk karakteri '_', büyük ve küçük haflerden birisi olabilir. Sonraki karakterlerde ise sayılar da kullanılabilir. Aşağıdaki değişken isimleri uygundur :  
+Değişkenlerin tüm karakterleri '_', küçük harf, büyük harf ve sayılardan oluşabilir. Aşağıdaki değişken isimleri uygundur :  
 `_sayı`  
 `sayı`  
 `Sayı`  
+`1sayı`  
 `sayı9`
